@@ -10,6 +10,10 @@ The article provides an in-depth look at Large Language Models (LLMs) and the se
 
 The article presents BloombergGPT, a 50 billion parameter autoregressive language model specialized for financial applications. It was trained on a mix of public data (345B tokens) and Bloomberg's proprietary financial data (363B tokens). BloombergGPT achieved strong results on financial NLP tasks, outperforming comparable general purpose models like GPT-NeoX. However, it maintained competitive performance on general NLP benchmarks, showing the benefits of mixed training data. The authors highlight concerns around releasing the model, as it could enable imitation of financial content or extraction of training data. They suggest careful testing procedures and controls are needed before deploying LLM-powered applications in sensitive areas like finance. The article provides details on model training to support reproducibility, acknowledging large models require substantial resources. Overall, it demonstrates domain-specific LLMs can excel on in-domain tasks but may pose risks if applied irresponsibly.
 
+3. “Do Anything Now”: Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models
+
+The paper examines "jailbreak prompts" designed to elicit unsafe or inappropriate responses from large language models. It collects and analyzes real-world jailbreak prompts from online sources over a 6 month period. The study characterizes the evolution of these prompts and evaluates their effectiveness across different language models and safety guardrails. The authors find that current safeguards have limited effectiveness against the most potent jailbreak prompts persistently shared online. They recommend stronger defense mechanisms and responsible disclosure to promote safer language models.
+
 
 
 
